@@ -30,9 +30,4 @@ This tool provides detailed information about an IP address, its class, type (pu
 ---
 
 ## Installation
-
-1. Make sure you have Python 3.x installed.
-2. Install dependencies:
-
-```bash
-pip install tqdm
+Make sure you have Python 3.x installed.
